@@ -1,0 +1,97 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background: hsl(47, 88%, 63%);
+    font-family: "Figtree", sans-serif;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+}
+
+.blog-card {
+    width: min(384px, 100%);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    background: hsl(0, 0%, 100%);
+    border: 1px solid hsl(0, 0%, 7%);
+    border-radius: 20px;
+    box-shadow: 8px 8px 0 hsl(0, 0%, 7%);
+}
+
+.blog-image {
+    width: 100%;
+    display: block;
+    border-radius: 10px;
+}
+
+.blog-content {
+    display: block;
+}
+
+.category {
+    display: inline-block;
+    margin-top: 24px;
+    padding: 5px 12px;
+    background: hsl(47, 88%, 63%);
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 800;
+}
+
+.publish-date {
+    margin-top: 12px;
+    color: hsl(0, 0%, 7%);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.blog-title {
+    margin-top: 12px;
+    font-size: 24px;
+    line-height: 1.2;
+}
+
+.blog-link {
+    color: hsl(0, 0%, 7%);
+    text-decoration: none;
+}
+
+.blog-link:hover,
+.blog-link:focus-visible {
+    color: hsl(47, 88%, 63%);
+}
+
+.blog-description {
+    margin-top: 12px;
+    color: hsl(0, 0%, 42%);
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+.author {
+    margin-top: 24px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.author-image {
+    width: 32px;
+    height: 32px;
+}
+
+.author-name {
+    font-size: 14px;
+    font-weight: 800;
+}
